@@ -1,2 +1,2 @@
 # Treinar-Js
-Um repositório de trino 
+Um repositório de treino
